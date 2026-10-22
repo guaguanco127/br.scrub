@@ -348,8 +348,8 @@
                         "rect": [
                             100.0,
                             100.0,
-                            1160.0,
-                            840.0
+                            1400.0,
+                            900.0
                         ],
                         "bglocked": 0,
                         "openinpresentation": 0,
@@ -394,7 +394,7 @@
                                     "patching_rect": [
                                         20.0,
                                         20.0,
-                                        220.0,
+                                        141.0,
                                         22.0
                                     ],
                                     "text": "in 1 @comment audio L",
@@ -412,9 +412,9 @@
                                         ""
                                     ],
                                     "patching_rect": [
-                                        250.0,
+                                        176.0,
                                         20.0,
-                                        220.0,
+                                        143.0,
                                         22.0
                                     ],
                                     "text": "in 2 @comment audio R",
@@ -432,14 +432,15 @@
                                         ""
                                     ],
                                     "patching_rect": [
-                                        480.0,
+                                        334.0,
                                         20.0,
-                                        220.0,
-                                        22.0
+                                        200.0,
+                                        35.0
                                     ],
                                     "text": "in 3 @comment on @default 1 @min 0 @max 1",
                                     "fontname": "Arial",
-                                    "fontsize": 12.0
+                                    "fontsize": 12.0,
+                                    "linecount": 2
                                 }
                             },
                             {
@@ -452,14 +453,15 @@
                                         ""
                                     ],
                                     "patching_rect": [
-                                        710.0,
+                                        549.0,
                                         20.0,
-                                        220.0,
-                                        22.0
+                                        200.0,
+                                        35.0
                                     ],
                                     "text": "in 4 @comment rate @default 1 @min -500 @max 500",
                                     "fontname": "Arial",
-                                    "fontsize": 12.0
+                                    "fontsize": 12.0,
+                                    "linecount": 2
                                 }
                             },
                             {
@@ -472,14 +474,15 @@
                                         ""
                                     ],
                                     "patching_rect": [
-                                        940.0,
+                                        764.0,
                                         20.0,
-                                        220.0,
-                                        22.0
+                                        200.0,
+                                        35.0
                                     ],
                                     "text": "in 5 @comment feedback @default 0 @min 0 @max 1",
                                     "fontname": "Arial",
-                                    "fontsize": 12.0
+                                    "fontsize": 12.0,
+                                    "linecount": 2
                                 }
                             },
                             {
@@ -492,14 +495,15 @@
                                         ""
                                     ],
                                     "patching_rect": [
+                                        979.0,
                                         20.0,
-                                        50.0,
-                                        220.0,
-                                        22.0
+                                        200.0,
+                                        49.0
                                     ],
                                     "text": "in 6 @comment feedback source 0 input 1 output @default 0 @min 0 @max 1",
                                     "fontname": "Arial",
-                                    "fontsize": 12.0
+                                    "fontsize": 12.0,
+                                    "linecount": 3
                                 }
                             },
                             {
@@ -512,14 +516,15 @@
                                         ""
                                     ],
                                     "patching_rect": [
-                                        250.0,
-                                        50.0,
-                                        220.0,
-                                        22.0
+                                        470.2692307692308,
+                                        157.0,
+                                        200.0,
+                                        49.0
                                     ],
                                     "text": "in 7 @comment lp hz (20000 = off) @default 20000 @min 100 @max 20000",
                                     "fontname": "Arial",
-                                    "fontsize": 12.0
+                                    "fontsize": 12.0,
+                                    "linecount": 3
                                 }
                             },
                             {
@@ -532,14 +537,15 @@
                                         ""
                                     ],
                                     "patching_rect": [
-                                        480.0,
-                                        50.0,
-                                        220.0,
-                                        22.0
+                                        685.2692307692307,
+                                        157.0,
+                                        200.0,
+                                        49.0
                                     ],
                                     "text": "in 8 @comment delay ms @default 3000 @min 10 @max 3000",
                                     "fontname": "Arial",
-                                    "fontsize": 12.0
+                                    "fontsize": 12.0,
+                                    "linecount": 3
                                 }
                             },
                             {
@@ -552,14 +558,15 @@
                                         ""
                                     ],
                                     "patching_rect": [
-                                        710.0,
-                                        50.0,
-                                        220.0,
-                                        22.0
+                                        900.2692307692307,
+                                        157.0,
+                                        200.0,
+                                        35.0
                                     ],
                                     "text": "in 9 @comment ramp ms @default 100 @min 10 @max 1500",
                                     "fontname": "Arial",
-                                    "fontsize": 12.0
+                                    "fontsize": 12.0,
+                                    "linecount": 2
                                 }
                             },
                             {
@@ -572,14 +579,15 @@
                                         ""
                                     ],
                                     "patching_rect": [
-                                        940.0,
-                                        50.0,
-                                        220.0,
-                                        22.0
+                                        1115.2692307692307,
+                                        157.0,
+                                        200.0,
+                                        49.0
                                     ],
                                     "text": "in 10 @comment overlap ms @default 100 @min 10 @max 1500",
                                     "fontname": "Arial",
-                                    "fontsize": 12.0
+                                    "fontsize": 12.0,
+                                    "linecount": 3
                                 }
                             },
                             {
@@ -592,14 +600,15 @@
                                         ""
                                     ],
                                     "patching_rect": [
-                                        20.0,
-                                        80.0,
-                                        220.0,
-                                        22.0
+                                        802.8846153846154,
+                                        282.0,
+                                        130.52884615384616,
+                                        62.0
                                     ],
                                     "text": "in 11 @comment reset count (any change = reset) @default 0",
                                     "fontname": "Arial",
-                                    "fontsize": 12.0
+                                    "fontsize": 12.0,
+                                    "linecount": 4
                                 }
                             },
                             {
@@ -612,14 +621,15 @@
                                         ""
                                     ],
                                     "patching_rect": [
-                                        250.0,
-                                        80.0,
-                                        220.0,
-                                        22.0
+                                        948.4134615384615,
+                                        282.0,
+                                        130.52884615384616,
+                                        62.0
                                     ],
                                     "text": "in 12 @comment clear count (any change = clear) @default 0",
                                     "fontname": "Arial",
-                                    "fontsize": 12.0
+                                    "fontsize": 12.0,
+                                    "linecount": 4
                                 }
                             },
                             {
@@ -632,14 +642,15 @@
                                         ""
                                     ],
                                     "patching_rect": [
-                                        480.0,
-                                        80.0,
-                                        220.0,
-                                        22.0
+                                        1093.9423076923076,
+                                        282.0,
+                                        130.52884615384616,
+                                        49.0
                                     ],
                                     "text": "in 13 @comment dry/wet @default 1 @min 0 @max 1",
                                     "fontname": "Arial",
-                                    "fontsize": 12.0
+                                    "fontsize": 12.0,
+                                    "linecount": 3
                                 }
                             },
                             {
@@ -652,14 +663,15 @@
                                         ""
                                     ],
                                     "patching_rect": [
-                                        710.0,
-                                        80.0,
-                                        220.0,
-                                        22.0
+                                        1239.4711538461538,
+                                        282.0,
+                                        130.52884615384616,
+                                        62.0
                                     ],
                                     "text": "in 14 @comment mix mode 0 thru 1 aux @default 0 @min 0 @max 1",
                                     "fontname": "Arial",
-                                    "fontsize": 12.0
+                                    "fontsize": 12.0,
+                                    "linecount": 4
                                 }
                             },
                             {
@@ -674,7 +686,7 @@
                                     ],
                                     "patching_rect": [
                                         20.0,
-                                        120.0,
+                                        420.0,
                                         1100.0,
                                         640.0
                                     ],
@@ -693,8 +705,8 @@
                                     "outlettype": [],
                                     "patching_rect": [
                                         20.0,
-                                        780.0,
-                                        150.0,
+                                        1090.0,
+                                        149.0,
                                         22.0
                                     ],
                                     "text": "out 1 @comment audio L",
@@ -710,9 +722,9 @@
                                     "numoutlets": 0,
                                     "outlettype": [],
                                     "patching_rect": [
-                                        420.0,
-                                        780.0,
-                                        150.0,
+                                        1101.0,
+                                        1090.0,
+                                        151.0,
                                         22.0
                                     ],
                                     "text": "out 2 @comment audio R",
@@ -743,6 +755,12 @@
                                     "destination": [
                                         "obj-15",
                                         1
+                                    ],
+                                    "midpoints": [
+                                        185.5,
+                                        84.0,
+                                        112.65384615384616,
+                                        84.0
                                     ]
                                 }
                             },
@@ -755,6 +773,12 @@
                                     "destination": [
                                         "obj-15",
                                         2
+                                    ],
+                                    "midpoints": [
+                                        343.5,
+                                        96.0,
+                                        195.80769230769232,
+                                        96.0
                                     ]
                                 }
                             },
@@ -767,6 +791,12 @@
                                     "destination": [
                                         "obj-15",
                                         3
+                                    ],
+                                    "midpoints": [
+                                        558.5,
+                                        108.0,
+                                        278.96153846153845,
+                                        108.0
                                     ]
                                 }
                             },
@@ -779,6 +809,12 @@
                                     "destination": [
                                         "obj-15",
                                         4
+                                    ],
+                                    "midpoints": [
+                                        773.5,
+                                        120.0,
+                                        362.11538461538464,
+                                        120.0
                                     ]
                                 }
                             },
@@ -791,6 +827,12 @@
                                     "destination": [
                                         "obj-15",
                                         5
+                                    ],
+                                    "midpoints": [
+                                        988.5,
+                                        132.0,
+                                        445.2692307692308,
+                                        132.0
                                     ]
                                 }
                             },
@@ -803,6 +845,12 @@
                                     "destination": [
                                         "obj-15",
                                         6
+                                    ],
+                                    "midpoints": [
+                                        479.7692307692308,
+                                        257.0,
+                                        528.4230769230769,
+                                        257.0
                                     ]
                                 }
                             },
@@ -815,6 +863,12 @@
                                     "destination": [
                                         "obj-15",
                                         7
+                                    ],
+                                    "midpoints": [
+                                        694.7692307692307,
+                                        221.0,
+                                        611.5769230769231,
+                                        221.0
                                     ]
                                 }
                             },
@@ -827,6 +881,12 @@
                                     "destination": [
                                         "obj-15",
                                         8
+                                    ],
+                                    "midpoints": [
+                                        909.7692307692307,
+                                        233.0,
+                                        694.7307692307693,
+                                        233.0
                                     ]
                                 }
                             },
@@ -839,6 +899,12 @@
                                     "destination": [
                                         "obj-15",
                                         9
+                                    ],
+                                    "midpoints": [
+                                        1124.7692307692307,
+                                        245.0,
+                                        777.8846153846154,
+                                        245.0
                                     ]
                                 }
                             },
@@ -851,6 +917,12 @@
                                     "destination": [
                                         "obj-15",
                                         10
+                                    ],
+                                    "midpoints": [
+                                        812.3846153846154,
+                                        395.0,
+                                        861.0384615384615,
+                                        395.0
                                     ]
                                 }
                             },
@@ -863,6 +935,12 @@
                                     "destination": [
                                         "obj-15",
                                         11
+                                    ],
+                                    "midpoints": [
+                                        957.9134615384615,
+                                        359.0,
+                                        944.1923076923077,
+                                        359.0
                                     ]
                                 }
                             },
@@ -875,6 +953,12 @@
                                     "destination": [
                                         "obj-15",
                                         12
+                                    ],
+                                    "midpoints": [
+                                        1103.4423076923076,
+                                        371.0,
+                                        1027.3461538461538,
+                                        371.0
                                     ]
                                 }
                             },
@@ -887,6 +971,12 @@
                                     "destination": [
                                         "obj-15",
                                         13
+                                    ],
+                                    "midpoints": [
+                                        1248.9711538461538,
+                                        383.0,
+                                        1110.5,
+                                        383.0
                                     ]
                                 }
                             },
