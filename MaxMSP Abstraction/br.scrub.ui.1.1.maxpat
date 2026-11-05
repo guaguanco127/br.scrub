@@ -18,7 +18,7 @@
         "openrectmode": 0,
         "openinpresentation": 1,
         "devicewidth": 352.0,
-        "description": "br.scrub.ui.1.0 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/",
+        "description": "br.scrub.ui.1.1 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/",
         "boxes": [
             {
                 "box": {
@@ -75,7 +75,7 @@
                         520.0,
                         33.0
                     ],
-                    "text": "br.scrub.ui.1.0 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/"
+                    "text": "br.scrub.ui.1.1 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/"
                 }
             },
             {
@@ -118,7 +118,7 @@
             },
             {
                 "box": {
-                    "comment": "On (Int) 1 = on, 0 = paused: fades out over 20 ms, then stops recording and reading (no CPU). Turning on again starts fresh chunks. Default 1",
+                    "comment": "On (Int) 1 = on, 0 = off: fades out over 20 ms, then stops reading but keeps recording, so turning on plays the last Delay ms at once. Default 1",
                     "id": "in-2",
                     "index": 3,
                     "maxclass": "inlet",
@@ -362,7 +362,7 @@
                         1010.0,
                         22.0
                     ],
-                    "text": "br.scrub.1.0"
+                    "text": "br.scrub.1.1"
                 }
             },
             {
@@ -2163,7 +2163,7 @@
                         414.0,
                         60.0
                     ],
-                    "text": "[br.scrub.1.0] is the real object: the gen~ lives inside it. This file only adds the panel, keeps each control's value in an [f]/[i] and re-sends them all at load (deferlow), and reports changes on the State outlet as <name> <value>."
+                    "text": "[br.scrub.1.1] is the real object: the gen~ lives inside it. This file only adds the panel, keeps each control's value in an [f]/[i] and re-sends them all at load (deferlow), and reports changes on the State outlet as <name> <value>."
                 }
             },
             {
@@ -2216,7 +2216,7 @@
             },
             {
                 "box": {
-                    "annotation": "br.scrub.ui.1.0 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/",
+                    "annotation": "br.scrub.ui.1.1 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/",
                     "background": 1,
                     "bgcolor": [
                         0.0,
@@ -2230,7 +2230,7 @@
                         0.0,
                         1.0
                     ],
-                    "hint": "br.scrub.ui.1.0 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/",
+                    "hint": "br.scrub.ui.1.1 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/",
                     "id": "obj-panel",
                     "maxclass": "panel",
                     "mode": 0,

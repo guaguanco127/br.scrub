@@ -15,7 +15,7 @@
             1600.0,
             720.0
         ],
-        "description": "_br.scrub.example.1.0 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/",
+        "description": "_br.scrub.example.1.1 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/",
         "boxes": [
             {
                 "box": {
@@ -32,7 +32,7 @@
                         520.0,
                         33.0
                     ],
-                    "text": "_br.scrub.example.1.0 -- Created by Brian Riordan, guaguanco127@gmail.com\nhttps://github.com/guaguanco127/"
+                    "text": "_br.scrub.example.1.1 -- Created by Brian Riordan, guaguanco127@gmail.com\nhttps://github.com/guaguanco127/"
                 }
             },
             {
@@ -85,7 +85,7 @@
                         601.0,
                         60.0
                     ],
-                    "text": "Two files, same DSP inside:\nbr.scrub.1.0 = core, no UI (in: L, R, On, Rate, Feedback, Source, LP, Delay, Ramp, Overlap, Reset, Clear, Dry/Wet, Mix Mode; out: L, R)\nbr.scrub.ui.1.0 = the same core with a panel and a State outlet"
+                    "text": "Two files, same DSP inside:\nbr.scrub.1.1 = core, no UI (in: L, R, On, Rate, Feedback, Source, LP, Delay, Ramp, Overlap, Reset, Clear, Dry/Wet, Mix Mode; out: L, R)\nbr.scrub.ui.1.1 = the same core with a panel and a State outlet"
                 }
             },
             {
@@ -1845,7 +1845,7 @@
                         120.0,
                         20.0
                     ],
-                    "text": "A: br.scrub.ui.1.0"
+                    "text": "A: br.scrub.ui.1.1"
                 }
             },
             {
@@ -1859,7 +1859,7 @@
                     "lockeddragscroll": 0,
                     "lockedsize": 0,
                     "maxclass": "bpatcher",
-                    "name": "br.scrub.ui.1.0.maxpat",
+                    "name": "br.scrub.ui.1.1.maxpat",
                     "numinlets": 14,
                     "numoutlets": 3,
                     "offset": [
@@ -1956,7 +1956,7 @@
                                         660.0,
                                         61.0
                                     ],
-                                    "text": "br.scrub.ui.1.0 sends its state out of its LAST outlet as named messages, the moment a control changes: on, rate, feedback, source, lp, delay, ramp, overlap, drywet, mode. Route them by name, not by position. (Reset and Clear are actions, not settings, so they are not in State.)"
+                                    "text": "br.scrub.ui.1.1 sends its state out of its LAST outlet as named messages, the moment a control changes: on, rate, feedback, source, lp, delay, ramp, overlap, drywet, mode. Route them by name, not by position. (Reset and Clear are actions, not settings, so they are not in State.)"
                                 }
                             },
                             {
@@ -2731,7 +2731,7 @@
                         420.0,
                         22.0
                     ],
-                    "text": "br.scrub.1.0"
+                    "text": "br.scrub.1.1"
                 }
             },
             {

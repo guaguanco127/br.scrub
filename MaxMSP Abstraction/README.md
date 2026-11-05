@@ -1,18 +1,19 @@
 # Max/MSP Abstractions:  
-## br.scrub.1.0
+## br.scrub.1.1
 
 By Brian Riordan  
 guaguanco127 [at] gmail [dot] com  
 brianriordanmusic [at] gmail [dot] com  
 [https://www.brianriordanmusic.com/](https://www.brianriordanmusic.com/)
 
-Repository for br.scrub.1.0, with all related files, can be found here: [https://github.com/guaguanco127/br.scrub](https://github.com/guaguanco127/br.scrub)  
+Repository for br.scrub.1.1, with all related files, can be found here: [https://github.com/guaguanco127/br.scrub](https://github.com/guaguanco127/br.scrub)  
 Additional programs can be found here: [https://github.com/guaguanco127/br.max](https://github.com/guaguanco127/br.max)
 
 These files were created with Max 9.
 
 ## Table of Contents
 
+[What's New in 1.1](#whats-new-in-11)  
 [About](#About)  
 [What is an abstraction?](#Abstraction)  
 [How To Install](#Install)  
@@ -20,6 +21,13 @@ These files were created with Max 9.
 [State outlet](#State)  
 [Example Patch](#Example)  
 [Credits](#Credits)  
+
+## What's New in 1.1
+
+- **No silence when you turn it On.** br.scrub used to stop recording while Off, so after turning it On you heard nothing for a whole Delay time (3 seconds with Delay 3000) while it recorded its first chunk. It now keeps recording your input in the background while Off, so On plays the last Delay ms of audio straight away, the way a delay line does. While Off it still skips the scrubbing itself, so it stays light on CPU.
+- **On/Off with Feedback stays click-free.** The feedback now fades in and out with On/Off, so switching in the middle of a chunk can't leave a step in the recording that clicks later.
+- **Reset and Clear while Off** happen at once. After a Clear it stays silent until a new chunk has been recorded, the same as when On.
+- **One version number.** Every file in this repository is now 1.1.
 
 ## <a name="About"></a>About
 
@@ -37,15 +45,15 @@ A stereo delay-line scrubber for Max/MSP, built in gen~. Three buffers take turn
 
 **Click-free:** Reset and Clear duck the sound for 10 ms around the jump, On/Off fades over 20 ms, Rate, Feedback, LP and Dry/Wet glide.
 
-**On/Off and Mix Mode:** Off fades out and then pauses: nothing is recorded or read, so it costs almost no CPU. On again starts fresh chunks. Mix Mode sets what you hear while Off: Thru = the input passes, Aux = silence, for an aux send. Dry/Wet (equal power) blends while On.
+**On/Off and Mix Mode:** Off fades out and stops the scrubbing, but keeps recording your input in the background (light on CPU), so turning On plays the last Delay ms right away. Mix Mode sets what you hear while Off: Thru = the input passes, Aux = silence, for an aux send. Dry/Wet (equal power) blends while On.
 
 **Any sample rate:** everything is set in ms and converted with the real sample rate; the buffers hold 3 seconds at 192 kHz.
 
-**Two files:** br.scrub.1.0 is the plain object: the Float control inlets take signals as well as numbers, so an LFO can sweep Rate (or LP, or Feedback). br.scrub.ui.1.0 adds the panel for a [bpatcher], plus a State outlet.
+**Two files:** br.scrub.1.1 is the plain object: the Float control inlets take signals as well as numbers, so an LFO can sweep Rate (or LP, or Feedback). br.scrub.ui.1.1 adds the panel for a [bpatcher], plus a State outlet.
 
 ### Controls
 
-**On:** 1 = on, 0 = paused (fades out over 20 ms, then nothing runs). Default 1.
+**On:** 1 = on, 0 = off (fades out over 20 ms and keeps recording, so On plays right away). Default 1.
 
 **Rate:** -500 to 500. Scrub speed, negative = backwards, 0 = stopped. Default 1.
 
@@ -79,11 +87,11 @@ By saving your logic in an abstraction, you can create modules that can be used 
 
 1. Make sure you have Max 9 installed in your computer. And, make sure you are using a Max patch that is inside of a folder.  
 
-2. Copy br.scrub.1.0.maxpat and br.scrub.ui.1.0.maxpat into the same folder as the Max patch you are using (the .ui file uses the plain object).
+2. Copy br.scrub.1.1.maxpat and br.scrub.ui.1.1.maxpat into the same folder as the Max patch you are using (the .ui file uses the plain object).
 
-3. For the version with dials, create a bpatcher object. Then, go inside of its inspector, select "choose" next to "Patcher File" and select br.scrub.ui.1.0.maxpat. Size the bpatcher to 352 x 96 to show all of the controls.
+3. For the version with dials, create a bpatcher object. Then, go inside of its inspector, select "choose" next to "Patcher File" and select br.scrub.ui.1.1.maxpat. Size the bpatcher to 352 x 96 to show all of the controls.
 
-4. For the plain object, create an object with its name (br.scrub.1.0, do not include brackets) and control it through its inlets (see below).
+4. For the plain object, create an object with its name (br.scrub.1.1, do not include brackets) and control it through its inlets (see below).
 
 ## <a name="Use"></a>How To Use
 
@@ -142,7 +150,7 @@ Each message carries the same value its inlet takes (rate is the real rate), so 
 
 ## <a name="Example"></a>Example Patch
 
-Open _br.scrub.example.1.0.maxpat (keep it in the same folder as both abstraction files). Pick a source in the menu: drum loop, Anton (both ship with Max), a drone, or your mic. It starts Off. Both outputs start muted at -70 dB: turn on the audio, then raise one slider slowly.
+Open _br.scrub.example.1.1.maxpat (keep it in the same folder as both abstraction files). Pick a source in the menu: drum loop, Anton (both ship with Max), a drone, or your mic. It starts Off. Both outputs start muted at -70 dB: turn on the audio, then raise one slider slowly.
 
 - **A, the version with dials:** click a recipe (it sets Rate, Feedback, Source, LP, Delay, Ramp and Overlap through A's inlets): grainy backwards, backwards smear, growl, whine, slow shimmer, long wash, and back to the defaults.
 - **B, the plain object:** a slow sine sweeps Rate between -2 and 2 (through 0, so it stops and turns around), with Feedback 0.6 on 600 ms chunks.

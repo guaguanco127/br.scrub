@@ -1,21 +1,29 @@
-# Ableton Max for Live device: br.scrub.1.0  
+# Ableton Max for Live device: br.scrub.1.1  
 
 By Brian Riordan  
 guaguanco127 [at] gmail [dot] com  
 brianriordanmusic [at] gmail [dot] com  
 [https://www.brianriordanmusic.com/](https://www.brianriordanmusic.com/)
 
-Repository for br.scrub.1.0, with all related files, can be found here: [https://github.com/guaguanco127/br.scrub](https://github.com/guaguanco127/br.scrub)  
+Repository for br.scrub.1.1, with all related files, can be found here: [https://github.com/guaguanco127/br.scrub](https://github.com/guaguanco127/br.scrub)  
 Additional programs can be found here: [https://github.com/guaguanco127/br.max](https://github.com/guaguanco127/br.max)
 
 These files were created with Max 9.
 
 ## Table of Contents
 
+[What's New in 1.1](#whats-new-in-11)  
 [About](#About)  
 [What is a Max for Live Device?](#M4L)  
 [How To Install](#Install)  
 [Credits](#Credits)  
+
+## What's New in 1.1
+
+- **No silence when you turn it On.** br.scrub used to stop recording while Off, so after turning it On you heard nothing for a whole Delay time (3 seconds with Delay 3000) while it recorded its first chunk. It now keeps recording your input in the background while Off, so On plays the last Delay ms of audio straight away, the way a delay line does. While Off it still skips the scrubbing itself, so it stays light on CPU.
+- **On/Off with Feedback stays click-free.** The feedback now fades in and out with On/Off, so switching in the middle of a chunk can't leave a step in the recording that clicks later.
+- **Reset and Clear while Off** happen at once. After a Clear it stays silent until a new chunk has been recorded, the same as when On.
+- **One version number.** Every file in this repository is now 1.1.
 
 ## <a name="About"></a>About
 
@@ -33,13 +41,13 @@ A stereo delay-line scrubber for Max/MSP, built in gen~. Three buffers take turn
 
 **Click-free:** Reset and Clear duck the sound for 10 ms around the jump, On/Off fades over 20 ms, Rate, Feedback, LP and Dry/Wet glide.
 
-**On/Off and Mix Mode:** Off fades out and then pauses: nothing is recorded or read, so it costs almost no CPU. On again starts fresh chunks. Mix Mode sets what you hear while Off: Thru = the input passes, Aux = silence, for an aux send. Dry/Wet (equal power) blends while On.
+**On/Off and Mix Mode:** Off fades out and stops the scrubbing, but keeps recording your input in the background (light on CPU), so turning On plays the last Delay ms right away. Mix Mode sets what you hear while Off: Thru = the input passes, Aux = silence, for an aux send. Dry/Wet (equal power) blends while On.
 
 **Any sample rate:** everything is set in ms and converted with the real sample rate; the buffers hold 3 seconds at 192 kHz.
 
 A compact stereo audio effect: twelve controls, all Live parameters, so you can automate them or map them to a controller (Reset and Clear are good candidates for buttons or pads). Two parameter banks: **Scrub** = Rate, Feedback, Source, LP, Delay, Ramp, Overlap, Dry/Wet; **Switches** = On, Mix Mode, Reset, Clear. There is no output gain: use Live's mixer. In Live's automation lane, Rate shows the dial position (-1 to 1); the number under the dial shows the real rate. Hover over a control to read what it does in Live's Info View.
 
-**On:** 1 = on, 0 = paused (fades out over 20 ms, then nothing runs). Default 1.
+**On:** 1 = on, 0 = off (fades out over 20 ms and keeps recording, so On plays right away). Default 1.
 
 **Rate:** -500 to 500. Scrub speed, negative = backwards, 0 = stopped. Default 1.
 
@@ -74,7 +82,7 @@ Max For Live brings the power and flexibility of Max to Ableton Live. Max For Li
 2. For Mac:  
 Go to your user folder  
 Then Music > Ableton > User Library > Presets > Audio Effects > Max Audio Effect  
-Copy br.scrub.1.0.amxd into that folder (the device is frozen: it is the only file you need)
+Copy br.scrub.1.1.amxd into that folder (the device is frozen: it is the only file you need)
 
 3. For Windows: \Users\[username]\Documents\Ableton\User Library\Presets\Audio Effects\Max Audio Effect  
 

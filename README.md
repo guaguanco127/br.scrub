@@ -1,25 +1,33 @@
 # Max/MSP Patches, Abstractions, Externals, RNBO, VSTs, and Ableton Max for Live
 
-## br.scrub.1.0
+## br.scrub.1.1
 
 By Brian Riordan  
 guaguanco127 [at] gmail [dot] com  
 brianriordanmusic [at] gmail [dot] com  
 [https://www.brianriordanmusic.com/](https://www.brianriordanmusic.com/)
 
-Repository for br.scrub.1.0, with all related files, can be found here: [https://github.com/guaguanco127/br.scrub](https://github.com/guaguanco127/br.scrub)  
+Repository for br.scrub.1.1, with all related files, can be found here: [https://github.com/guaguanco127/br.scrub](https://github.com/guaguanco127/br.scrub)  
 Additional programs can be found here: [https://github.com/guaguanco127/br.max](https://github.com/guaguanco127/br.max)
 
 These files were created with Max 9, or RNBO.
 
 ## Links
 
+[What's New in 1.1](#whats-new-in-11)  
 [About](#About)  
 [Max/MSP Abstraction](https://github.com/guaguanco127/br.scrub/tree/main/MaxMSP%20Abstraction) To use as an abstraction within Max/MSP  
 [Max/MSP RNBO for External or VST](https://github.com/guaguanco127/br.scrub/tree/main/RNBO%20Patchers%20for%20External%20or%20VST) To build your own Max external, or a VST or AU audio plugin (needs RNBO)  
 [Ableton Max for Live Device](https://github.com/guaguanco127/br.scrub/tree/main/Ableton%20Max%20For%20Live) To use inside of Ableton Suite  
 
 **Max for Live note:** if Live's audio engine is off (no audio output device chosen, an orange bar at the bottom of Live), the device opens with its controls at 0 or their lowest value. Turn audio on and they jump to their default values by themselves.
+
+## What's New in 1.1
+
+- **No silence when you turn it On.** br.scrub used to stop recording while Off, so after turning it On you heard nothing for a whole Delay time (3 seconds with Delay 3000) while it recorded its first chunk. It now keeps recording your input in the background while Off, so On plays the last Delay ms of audio straight away, the way a delay line does. While Off it still skips the scrubbing itself, so it stays light on CPU.
+- **On/Off with Feedback stays click-free.** The feedback now fades in and out with On/Off, so switching in the middle of a chunk can't leave a step in the recording that clicks later.
+- **Reset and Clear while Off** happen at once. After a Clear it stays silent until a new chunk has been recorded, the same as when On.
+- **One version number.** Every file in this repository is now 1.1.
 
 ## <a name="About"></a>About
 
@@ -37,13 +45,13 @@ A stereo delay-line scrubber for Max/MSP, built in gen~. Three buffers take turn
 
 **Click-free:** Reset and Clear duck the sound for 10 ms around the jump, On/Off fades over 20 ms, Rate, Feedback, LP and Dry/Wet glide.
 
-**On/Off and Mix Mode:** Off fades out and then pauses: nothing is recorded or read, so it costs almost no CPU. On again starts fresh chunks. Mix Mode sets what you hear while Off: Thru = the input passes, Aux = silence, for an aux send. Dry/Wet (equal power) blends while On.
+**On/Off and Mix Mode:** Off fades out and stops the scrubbing, but keeps recording your input in the background (light on CPU), so turning On plays the last Delay ms right away. Mix Mode sets what you hear while Off: Thru = the input passes, Aux = silence, for an aux send. Dry/Wet (equal power) blends while On.
 
 **Any sample rate:** everything is set in ms and converted with the real sample rate; the buffers hold 3 seconds at 192 kHz.
 
 You can use it as an abstraction within Max/MSP or as a Max for Live device within Ableton Live Suite. With RNBO you can also build your own Max external or VST/AU plugin from the included RNBO patch.
 
-**On:** 1 = on, 0 = paused (fades out over 20 ms, then nothing runs). Default 1.
+**On:** 1 = on, 0 = off (fades out over 20 ms and keeps recording, so On plays right away). Default 1.
 
 **Rate:** -500 to 500. Scrub speed, negative = backwards, 0 = stopped. Default 1.
 
@@ -75,11 +83,11 @@ Each channel has three buffers in one gen~ Data. One records the input (plus fee
 
 | File | What it is |
 |---|---|
-| br.scrub.1.0 | No UI. The plain object to patch with |
-| br.scrub.ui.1.0 | With On, Source, Reset, Clear and Thru/Aux buttons and dials for Rate, Delay, Ramp, Overlap, Feedback, LP and Dry/Wet, ready for a [bpatcher] (352 x 96) |
-| _br.scrub.example.1.0 | Example patch: open this first. Pick a source (drum loop, voice, a drone or your mic) |
-| br.scrub.rnbo.1.0 | RNBO patch, to export a Max external or a VST/AU plugin |
-| br.scrub.1.0.amxd | Max for Live audio effect |
+| br.scrub.1.1 | No UI. The plain object to patch with |
+| br.scrub.ui.1.1 | With On, Source, Reset, Clear and Thru/Aux buttons and dials for Rate, Delay, Ramp, Overlap, Feedback, LP and Dry/Wet, ready for a [bpatcher] (352 x 96) |
+| _br.scrub.example.1.1 | Example patch: open this first. Pick a source (drum loop, voice, a drone or your mic) |
+| br.scrub.rnbo.1.1 | RNBO patch, to export a Max external or a VST/AU plugin |
+| br.scrub.1.1.amxd | Max for Live audio effect |
 
 The UI version contains the plain version and has the same inlets. Its outlets are Left, Right and State; the plain object's are Left and Right. Open the UI version in patching mode for comments on how it is built.
 
