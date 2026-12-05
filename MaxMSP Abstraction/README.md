@@ -85,11 +85,11 @@ By saving your logic in an abstraction, you can create modules that can be used 
 
 ## <a name="Install"></a>How To Install
 
-1. Make sure you have Max 9 installed in your computer. And, make sure you are using a Max patch that is inside of a folder.  
+1. Make sure you have Max 9 installed on your computer, and that your Max patch is saved inside a folder.  
 
 2. Copy br.scrub.1.1.maxpat and br.scrub.ui.1.1.maxpat into the same folder as the Max patch you are using (the .ui file uses the plain object).
 
-3. For the version with dials, create a bpatcher object. Then, go inside of its inspector, select "choose" next to "Patcher File" and select br.scrub.ui.1.1.maxpat. Size the bpatcher to 352 x 96 to show all of the controls.
+3. For the version with dials, create a bpatcher object. Then, open its Inspector, select "choose" next to "Patcher File" and select br.scrub.ui.1.1.maxpat. Size the bpatcher to 352 x 96 to show all of the controls.
 
 4. For the plain object, create an object with its name (br.scrub.1.1, do not include brackets) and control it through its inlets (see below).
 
